@@ -1,0 +1,613 @@
+[
+  {
+    "id": "mg_43_machine_gun",
+    "name": "MG-43 Machine Gun",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowRight"],
+    "image": "mg-43.svg"
+  },
+  {
+    "id": "eat_17_expendable_anti_tank",
+    "name": "EAT-17 Expendable Anti-Tank",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowLeft", "ArrowUp", "ArrowRight"],
+    "image": "EAT-17.svg"
+  },
+  
+  
+  {
+    "id": "m_105_stalwart",
+    "name": "M-105 Stalwart",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowUp", "ArrowLeft"],
+    "image": "Stalwart_Stratagem_Icon.svg"
+  },
+  {
+    "id": "las_98_laser_cannon",
+    "name": "LAS-98 Laser Cannon",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowLeft"],
+    "image": "Laser_Cannon_Stratagem_Icon.svg"
+  },
+  {
+    "id": "apw_1_anti_materiel_rifle",
+    "name": "APW-1 Anti-Materiel Rifle",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"],
+    "image": "Anti-Materiel_Rifle_Stratagem_Icon.svg"
+  },
+  {
+    "id": "gr_8_recoilless_rifle",
+    "name": "GR-8 Recoilless Rifle",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowRight", "ArrowLeft"],
+    "image": "Recoilless_Rifle_Stratagem_Icon.svg"
+  },
+  {
+    "id": "gl-21_grenade_launcher",
+    "name": "GL-21 Grenade Launcher",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowRight", "ArrowLeft"],
+    "image": "Grenade_Launcher_Stratagem_Icon.svg"
+  },
+  {
+    "id": "flam_40_flamethrower",
+    "name": "FLAM-40 Flamethrower",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "Flamethrower_Stratagem_Icon.svg"
+  },
+  {
+    "id": "mg_206_heavy_machine_gun",
+    "name": "MG-206 Heavy Machine Gun",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowDown", "ArrowDown"],
+    "image": "Heavy_Machine_Gun_Stratagem_Icon.svg"
+  },
+  {
+    "id": "ac_8_autocannon",
+    "name": "AC-8 Autocannon",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowUp", "ArrowRight"],
+    "image": "Autocannon_Stratagem_Icon.svg"
+  },
+  {
+    "id": "arc_3_arc_thrower",
+    "name": "ARC-3 Arc Thrower",
+    "sequence": ["ArrowDown", "ArrowRight", "ArrowDown", "ArrowUp", "ArrowLeft"],
+    "image": "Arc_Thrower_Stratagem_Icon.svg"
+  },
+  {
+    "id": "las_99_quasar_cannon",
+    "name": "LAS-99 Quasar Cannon",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "Quasar_Cannon_Stratagem_Icon.svg"
+  },
+  {
+    "id": "rl_77_airburst_rocket_launcher",
+    "name": "RL-77 Airburst Rocket Launcher",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "Airburst_Rocket_Launcher_Stratagem_Icon.svg"
+  },
+  {
+    "id": "mls_4x_commando",
+    "name": "MLS-4X Commando",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowDown", "ArrowRight"],
+    "image": "Commando_Stratagem_Icon.svg"
+  },
+  
+  {
+    "id": "faf_14_spear",
+    "name": "FAF-14 Spear",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowUp", "ArrowDown", "ArrowDown"],
+    "image": "Spear_Stratagem_Icon.svg"
+  },
+  {
+    "id": "rs_422_railgun",
+    "name": "RS-422 Railgun",
+    "sequence": ["ArrowDown", "ArrowRight", "ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "Railgun_Stratagem_Icon.svg"
+  },
+  {
+    "id": "w_a_s_p_launcher",
+    "name": "STA-X3 W.A.S.P. Launcher",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowRight", "ArrowDown", "ArrowLeft"],
+    "image": "W.A.S.P._Launcher_Stratagem_Icon.svg"
+  },
+  {
+    "id": "breaching_hammer",
+    "name": "CQC-20 Breaching Hammer",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown", "ArrowDown"],
+    "image": "Breaching_Hammer_Stratagem_Icon.svg"
+  },
+  {
+    "id": "plas_45_epoch",
+    "name": "PLAS-45 Epoch",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowDown"],
+    "image": "Epoch_Stratagem_Icon.svg"
+  },
+  {
+    "id": "speargun",
+    "name": "S-11 Speargun",
+    "sequence": ["ArrowDown", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "ArrowRight"],
+    "image": "Speargun_Stratagem_Icon.svg"
+  },
+   {
+    "id": "defoliation_tool",
+    "name": "CQC-9 Defoliation Tool",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowRight", "ArrowDown"],
+    "image": "Defoliation_Tool_Stratagem_Icon.svg"
+  },
+  {
+    "id": "leveller",
+    "name": "EAT-411 Leveller",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowLeft", "ArrowUp", "ArrowDown"],
+    "image": "Leveller_Stratagem_Icon.svg"
+  },
+  {
+    "id": "sterilizer",
+    "name": "TX-41 Sterilizer",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowLeft", "ArrowRight"],
+    "image": "Sterilizer_Stratagem_Icon.svg"
+  },
+  
+  {
+    "id": "de_escalator",
+    "name": "GL-52 De-Escalator",
+    "sequence": ["ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "De-Escalator_Stratagem_Icon.svg"
+  },
+  {
+    "id": "EAT-700 expendable_napalm",
+    "name": "EAT-700 Expendable Napalm",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowDown", "ArrowLeft","ArrowUp", "ArrowLeft"],
+    "image": "Expendable_Napalm_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_gatling_barrage",
+    "name": "Orbital Gatling Barrage",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp", "ArrowUp"],
+    "image": "Orbital_Gatling_Barrage_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_airburst_strike",
+    "name": "Orbital Airburst Strike",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowRight"],
+    "image": "Orbital_Airburst_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_120mm_he_barrage",
+    "name": "Orbital 120mm HE Barrage",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowDown"],
+    "image": "Orbital_120mm_HE_Barrage_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_380mm_he_barrage",
+    "name": "Orbital 380mm HE Barrage",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowUp", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowDown"],
+    "image": "Orbital_380mm_HE_Barrage_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_walking_barrage",
+    "name": "Orbital Walking Barrage",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowRight", "ArrowDown", "ArrowRight", "ArrowDown"],
+    "image": "Orbital_Walking_Barrage_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_laser",
+    "name": "Orbital Laser",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown"],
+    "image": "Orbital_Laser_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_railcannon_strike",
+    "name": "Orbital Railcannon Strike",
+    "sequence": ["ArrowRight", "ArrowUp", "ArrowDown", "ArrowDown", "ArrowRight"],
+    "image": "Orbital_Railcannon_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_precision_strike",
+    "name": "Orbital Precision Strike",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowUp"],
+    "image": "Orbital_Precision_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_gas_strike",
+    "name": "Orbital Gas Strike",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowDown", "ArrowRight"],
+    "image": "Orbital_Gas_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_ems_strike",
+    "name": "Orbital EMS Strike",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowLeft", "ArrowDown"],
+    "image": "Orbital_EMS_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_smoke_strike",
+    "name": "Orbital Smoke Strike",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowDown", "ArrowUp"],
+    "image": "Orbital_Smoke_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_napalm_barrage",
+    "name": "Orbital Napalm Barrage",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowLeft", "ArrowDown", "ArrowRight"],
+    "image": "Orbital_Napalm_Barrage_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_strafing_run",
+    "name": "Eagle Strafing Run",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowRight"],
+    "image": "Eagle_Strafing_Run_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_airstrike",
+    "name": "Eagle Airstrike",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowDown", "ArrowRight"],
+    "image": "Eagle_Airstrike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_cluster_bomb",
+    "name": "Eagle Cluster Bomb",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowDown", "ArrowDown", "ArrowRight"],
+    "image": "Eagle_Cluster_Bomb_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_napalm_airstrike",
+    "name": "Eagle Napalm Airstrike",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowDown", "ArrowUp"],
+    "image": "Eagle_Napalm_Airstrike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_smoke_strike",
+    "name": "Eagle Smoke Strike",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowUp", "ArrowDown"],
+    "image": "Eagle_Smoke_Strike_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_110mm_rocket_pods",
+    "name": "Eagle 110mm Rocket Pods",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowUp", "ArrowLeft"],
+    "image": "Eagle_110mm_Rocket_Pods_Stratagem_Icon.svg"
+  },
+  {
+    "id": "eagle_500kg_bomb",
+    "name": "Eagle 500kg Bomb",
+    "sequence": ["ArrowUp", "ArrowRight", "ArrowDown", "ArrowDown", "ArrowDown"],
+    "image": "Eagle 500.svg"
+  },
+  {
+    "id": "eagle_rearm",
+    "name": "Eagle Rearm",
+    "sequence": ["ArrowUp", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"],
+    "image": "Eagle_Rearm_Stratagem_Icon.svg"
+  },
+  {
+    "id": "lift_850_jump_pack",
+    "name": "LIFT-850 Jump Pack",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "Jump_Pack_Stratagem_Icon.svg"
+  },
+  {
+    "id": "b_1_supply_pack",
+    "name": "B-1 Supply Pack",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowUp", "ArrowDown"],
+    "image": "Supply_Pack_Stratagem_Icon (1).svg"
+  },
+  {
+    "id": "ax_las_5_guard_dog_rover",
+    "name": "AX/LAS-5 \"Guard Dog\" Rover",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowRight"],
+    "image": "Guard_Dog_Stratagem_Icon.svg"
+  },
+  {
+    "id": "sh_20_ballistic_shield_backpack",
+    "name": "SH-20 Ballistic Shield Backpack",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowDown", "ArrowUp", "ArrowLeft"],
+    "image": "Ballistic_Shield_Backpack_Stratagem_Icon.svg"
+  },
+  {
+    "id": "sh_32_shield_generator_pack",
+    "name": "SH-32 Shield Generator Pack",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight"],
+    "image": "Shield_Generator_Pack_Stratagem_Icon.svg"
+  },
+  {
+    "id": "ax_ar_23_guard_dog",
+    "name": "AX/AR-23 \"Guard Dog\"",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowDown"],
+    "image": "Guard_Dog_Stratagem_Icon.svg"
+  },
+  {
+    "id": "dark_fluid_vessel",
+    "name": "Dark Fluid Vessel",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowRight", "ArrowLeft", "ArrowDown"],
+    "image": "Dark_Fluid_Vessel_Stratagem_Icon.svg"
+  },
+  {
+    "id": "warp_pack",
+    "name": "Warp Pack",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowRight", "ArrowLeft", "ArrowLeft"],
+    "image": "Warp_Pack_Stratagem_Icon.svg"
+  },
+  {
+    "id": "md_6_anti_personnel_minefield",
+    "name": "MD-6 Anti-Personnel Minefield",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowRight"],
+    "image": "Anti-Personnel_Minefield_Stratagem_Icon.svg"
+  },
+  {
+    "id": "md_i4_incendiary_minefield",
+    "name": "MD-I4 Incendiary Minefield",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowLeft", "ArrowDown"],
+    "image": "Anti-Personnel_Minefield_Stratagem_Icon.svg"
+  },
+  {
+    "id": "anti_tank_mines",
+    "name": "MD-17 Anti-Tank Mines",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowDown", "ArrowRight"],
+    "image": "Anti-Tank_Mines_Stratagem_Icon.svg"
+  },
+  {
+    "id": "gas_mines",
+    "name": "Gas Mines",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowDown", "ArrowRight"],
+    "image": "Gas_Mines_Stratagem_Icon.svg"
+  },
+  {
+    "id": "fx_12_shield_generator_relay",
+    "name": "FX-12 Shield Generator Relay",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowRight"],
+    "image": "Shield_Generator_Relay_Stratagem_Icon.svg"
+  },
+  {
+    "id": "a_arc_3_tesla_tower",
+    "name": "A/ARC-3 Tesla Tower",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "Tesla_Tower_Stratagem_Icon.svg"
+  },
+  {
+    "id": "hmg_emplacement",
+    "name": "E-MG-101 HMG Emplacement",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight", "ArrowRight", "ArrowLeft"],
+    "image": "HMG_Emplacement_Stratagem_Icon.svg"
+  },
+  {
+    "id": "anti_tank_emplacement",
+    "name": "Anti-Tank Emplacement",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft", "ArrowDown"],
+    "image": "Anti-Tank_Emplacement_Stratagem_Icon.svg"
+  },
+  {
+    "id": "machine_gun_sentry",
+    "name": "A/MG-43 Machine Gun Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowRight", "ArrowUp"],
+    "image": "Machine_Gun_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "gatling_sentry",
+    "name": "A/G-16 Gatling Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowLeft"],
+    "image": "Gatling_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "mortar_sentry",
+    "name": "A/M-12 Mortar Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowRight", "ArrowDown"],
+    "image": "Mortar_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "autocannon_sentry",
+    "name": "A/AC-8 Autocannon Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowUp"],
+    "image": "Autocannon_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "rocket_sentry",
+    "name": "A/MLS-4X Rocket Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowRight", "ArrowLeft"],
+    "image": "Rocket_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "ems_mortar_sentry",
+    "name": "A/M-23 EMS Mortar Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown", "ArrowRight"],
+    "image": "EMS_Mortar_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "flame_sentry",
+    "name": "Flame Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown", "ArrowLeft"],
+    "image": "Flame_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "laser_sentry",
+    "name": "Laser Sentry",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowUp", "ArrowDown"],
+    "image": "Laser_Sentry_Stratagem_Icon.svg"
+  },
+  {
+    "id": "exo_45_patriot_exosuit",
+    "name": "EXO-45 Patriot Exosuit",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowDown"],
+    "image": "Patriot_Exosuit_Stratagem_Icon.svg"
+  },
+  {
+    "id": "exo_49_emancipator_exosuit",
+    "name": "EXO-49 Emancipator Exosuit",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowUp"],
+    "image": "Emancipator_Exosuit_Stratagem_Icon.svg"
+  },
+  {
+    "id": "td_110_bastion",
+    "name": "TD-110 Bastion",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "Bastion_MK_XVI_Stratagem_Icon.svg"
+  },
+  {
+    "id": "fast_recon_vehicle",
+    "name": "Fast Recon Vehicle",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowLeft", "ArrowRight", "ArrowRight"],
+    "image": "Fast_Recon_Vehicle_Stratagem_Icon.svg"
+  },
+  {
+    "id": "reinforce",
+    "name": "Reinforce",
+    "sequence": ["ArrowUp", "ArrowDown", "ArrowRight", "ArrowLeft", "ArrowUp"],
+    "image": "Reinforcements.svg"
+  },
+  {
+    "id": "sos_beacon",
+    "name": "SOS Beacon",
+    "sequence": ["ArrowUp", "ArrowDown", "ArrowRight", "ArrowUp"],
+    "image": "SOS_Beacon_Stratagem_Icon.svg"
+  },
+  {
+    "id": "b_1_supply_pack_resupply",
+    "name": "Resupply",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowUp", "ArrowRight"],
+    "image": "Resupply_Stratagem_Icon.svg"
+  },
+  {
+    "id": "seaf_artillery",
+    "name": "SEAF Artillery",
+    "sequence": ["ArrowRight", "ArrowUp", "ArrowUp", "ArrowDown"],
+    "image": "SEAF_Artillery_Stratagem_Icon.svg"
+  },
+  {
+    "id": "super_earth_flag",
+    "name": "Super Earth Flag",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "Super_Earth_Flag_Stratagem_Icon.svg"
+  },
+  {
+    "id": "hellbomb",
+    "name": "Hellbomb",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown", "ArrowUp"],
+    "image": "Portable_Hellbomb_Stratagem_Icon.svg"
+  },
+  {
+    "id": "upload_data",
+    "name": "Upload Data",
+    "sequence": ["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowUp", "ArrowUp"],
+    "image": "Start_Upload_Stratagem_Icon.svg"
+  },
+  {
+    "id": "seismic_probe",
+    "name": "Seismic Probe",
+    "sequence": ["ArrowUp", "ArrowUp", "ArrowLeft", "ArrowRight", "ArrowDown", "ArrowDown"],
+    "image": "Seismic_Probe_Stratagem_Icon.svg"
+  },
+  {
+    "id": "orbital_illumination_flare",
+    "name": "Orbital Illumination Flare",
+    "sequence": ["ArrowRight", "ArrowRight", "ArrowLeft", "ArrowLeft"],
+    "image": "Orbital_Illumination_Flare_Stratagem_Icon.svg"
+  },
+  {
+    "id": "mission_cargo_container",
+    "name": "Cargo Container",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowDown", "ArrowUp", "ArrowUp", "ArrowLeft"],
+    "image": "Cargo_Container_Stratagem_Icon.svg"
+  },
+  {
+    "id": "belt_fed_grenade_launcher",
+    "name": "Belt-Fed Grenade Launcher",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowRight"],
+    "image": "Belt-Fed_Grenade_Launcher_Stratagem_Icon.svg"
+  },
+
+  {
+    "id": "c4_pack",
+    "name": "C4 Pack",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowLeft", "ArrowDown"],
+    "image": "C4_Pack_Stratagem_Icon.svg"
+  },
+  
+  
+ 
+  {
+    "id": "directional_shield",
+    "name": "Directional Shield",
+    "sequence": ["ArrowDown", "ArrowDown", "ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"],
+    "image": "Directional_Shield_Stratagem_Icon.svg"
+  },
+  {
+    "id": "dog_breath",
+    "name": "Dog Breath",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowLeft"],
+    "image": "Dog_Breath_Stratagem_Icon.svg"
+  },
+  
+  {
+    "id": "grenadier_battlement",
+    "name": "Grenadier Battlement",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowUp"],
+    "image": "Grenadier_Battlement_Stratagem_Icon.svg"
+  },
+  {
+    "id": "hive_breaker",
+    "name": "Hive Breaker",
+    "sequence": ["ArrowRight", "ArrowDown", "ArrowDown", "ArrowRight"],
+    "image": "Hive Breaker.svg"
+  },
+  {
+    "id": "hot_dog",
+    "name": "Hot Dog",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowRight"],
+    "image": "Hot_Dog_Stratagem_Icon.svg"
+  },
+  {
+    "id": "hover_pack",
+    "name": "Hover Pack",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowDown", "ArrowRight", "ArrowRight"],
+    "image": "Hover_Pack_Stratagem_Icon.svg"
+  },
+  {
+    "id": "incendiary_mines",
+    "name": "Incendiary Mines",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowRight", "ArrowDown", "ArrowLeft"],
+    "image": "Incendiary_Mines_Stratagem_Icon.svg"
+  },
+  {
+    "id": "k_9",
+    "name": "K-9",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowLeft"],
+    "image": "K-9_Stratagem_Icon.svg"
+  },
+  {
+    "id": "leveller",
+    "name": "Leveller",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowUp", "ArrowLeft", "ArrowDown", "ArrowRight"],
+    "image": "Leveller_Stratagem_Icon.svg"
+  },
+  {
+    "id": "maxigun",
+    "name": "Maxigun",
+    "sequence": ["ArrowDown", "ArrowLeft", "ArrowUp", "ArrowRight", "ArrowRight"],
+    "image": "Maxigun_Stratagem_Icon.svg"
+  },
+  {
+    "id": "one_true_flag",
+    "name": "One True Flag",
+    "sequence": ["ArrowUp", "ArrowDown", "ArrowRight", "ArrowLeft", "ArrowDown"],
+    "image": "One_True_Flag_Stratagem_Icon.svg"
+  },
+  {
+    "id": "prospecting_drill",
+    "name": "Prospecting Drill",
+    "sequence": ["ArrowDown", "ArrowRight", "ArrowDown", "ArrowUp", "ArrowLeft", "ArrowLeft"],
+    "image": "Prospecting_Drill_Stratagem_Icon.svg"
+  },
+  {
+    "id": "fast_rover",
+    "name": "Fast Rover",
+    "sequence": ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowLeft", "ArrowRight", "ArrowRight"],
+    "image": "Rover_Stratagem_Icon.svg"
+  },
+  {
+    "id": "sssd_delivery",
+    "name": "SSSD Delivery",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "SSSD Delivery.svg"
+  },
+  {
+    "id": "solo_silo",
+    "name": "Solo Silo",
+    "sequence": ["ArrowLeft", "ArrowDown", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowDown", "ArrowUp", "ArrowDown", "ArrowUp"],
+    "image": "Solo_Silo_Stratagem_Icon.svg"
+  }
+  
+  
+]

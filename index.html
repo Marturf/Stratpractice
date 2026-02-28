@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stratagem Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header-box">
+        <h2>Stratagem Practice</h2>
+        
+        <div class="stratagem-info" id="stratagem-info-box">
+            
+            <div class="custom-dropdown" id="custom-dropdown">
+                <div class="dropdown-selected" id="dropdown-selected">Loading...</div>
+                <div class="dropdown-menu" id="dropdown-menu">
+                    <input type="text" id="dropdown-search" placeholder="Search Stratagems..." autocomplete="off">
+                    <div class="dropdown-list" id="dropdown-list"></div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="arrow-container" id="arrow-display"></div>
+        
+        <div class="reset-box" id="reset-btn">START PRACTICE</div>
+    </div>
+
+    <div class="timer-box" style="display: flex; justify-content: space-between;">
+        <div style="display: flex; gap: 40px;">
+            <div>TIME: <span id="time-display">0.00</span>s</div>
+            <div id="score-wrapper">SCORE: <span id="score-display">0</span></div>
+        </div>
+        <div id="best-time-wrapper">BEST: <span id="best-time-display">--</span>s</div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+/* style.css - The Complete Paint Job! */
+
+body {
+    background-color: #0a0a0a;
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+    user-select: none;
+}
+
+.header-box {
+    background-color: #151515;
+    border: 2px solid #333333;
+    padding: 20px;
+    width: 850px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.8);
+}
+
+.stratagem-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    background-color: #222222;
+    padding: 10px;
+    border: 1px solid #444444;
+}
+
+    /* --- NEW CUSTOM DROPDOWN --- */
+/* --- NEW CUSTOM DROPDOWN --- */
+.custom-dropdown {
+    position: relative;
+    flex-grow: 1;
+    font-family: monospace;
+}
+
+.dropdown-selected {
+    background-color: #2a2a2a;
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+    border: 1px solid #555555;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 24px;
+}
+
+.dropdown-menu {
+    display: none; /* This is the line that hides the giant list! */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a;
+    border: 1px solid #555555;
+    z-index: 100;
+    flex-direction: column;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.8);
+}
+.dropdown-menu.show {
+    display: flex; /* JavaScript toggles this! */
+}
+
+#dropdown-search {
+    background-color: #111111;
+    color: #ffe900;
+    border: none;
+    border-bottom: 2px solid #444;
+    padding: 12px;
+    font-family: monospace;
+    font-size: 16px;
+    outline: none;
+}
+
+#dropdown-search::placeholder {
+    color: #666;
+}
+
+.dropdown-list {
+    overflow-y: auto;
+    max-height: 400px; /* Forces a scrollbar if the list is too long! */
+}
+
+/* Custom Scrollbar for the list */
+.dropdown-list::-webkit-scrollbar { width: 8px; }
+.dropdown-list::-webkit-scrollbar-track { background: #111; }
+.dropdown-list::-webkit-scrollbar-thumb { background: #555; }
+.dropdown-list::-webkit-scrollbar-thumb:hover { background: #ffe900; }
+
+.dropdown-item {
+    padding: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 1px solid #2a2a2a;
+    transition: background-color 0.1s;
+    font-size: 16px;
+}
+
+.dropdown-item:hover {
+    background-color: #333333;
+    color: #ffe900;
+}
+
+.dropdown-item img, .dropdown-selected img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+
+.arrow-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    font-size: 60px;
+    background-color: #111111;
+    border: 2px solid #555555; /* Default border */
+    padding: 10px 20px;
+    min-height: 50px;
+    overflow: hidden; 
+    position: relative;
+    transition: border-color 0.1s; /* Makes the color snap smoothly! */
+}
+
+/* NEW: Synced Border Colors! */
+.arrow-container.start { border-color: #ffe900; }
+.arrow-container.success { border-color: #6ecb89; }
+.arrow-container.error { border-color: #c25e5a; }
+
+.arrow-container.infinite {
+    justify-content: flex-start;
+    padding: 20px 0; 
+}
+
+.arrow-container.infinite {
+    justify-content: flex-start;
+    padding: 20px 0; 
+}
+
+.belt {
+    display: flex;
+    gap: 15px;
+    transition: transform 0.15s cubic-bezier(0.2, 0.8, 0.2, 1); 
+    will-change: transform;
+}
+
+.arrow {
+    min-width: 70px; 
+    text-align: center;
+    color: #444444; 
+    transition: color 0.1s, opacity 0.3s, transform 0.1s;
+    font-family: sans-serif;
+    font-weight: 900;
+}
+
+/* NEW CUSTOM COLORS! :D */
+.arrow.active {
+    color: #ffe900; 
+    text-shadow: 0px 0px 8px rgba(255, 233, 0, 0.5);
+}
+
+.arrow.error {
+    color: #c25e5a; 
+    text-shadow: 0px 0px 8px rgba(194, 94, 90, 0.5);
+}
+
+.arrow.success {
+    color: #6ecb89; 
+    text-shadow: 0px 0px 8px rgba(110, 203, 137, 0.5);
+    transform: scale(1.1); 
+}
+    
+.timer-box {
+    margin-top: 10px;
+    font-size: 20px;
+    width: 850px;
+    text-align: left;
+    color: #cccccc;
+    font-weight: bold;
+}
+
+/* --- THE BUTTON LOGIC --- */
+.reset-box {
+    margin-top: 20px;
+    padding: 10px;
+    border: 2px solid #444;
+    background-color: transparent;
+    background-image: repeating-linear-gradient(
+        45deg,
+        #1a1a1a,
+        #1a1a1a 10px,
+        #222222 10px,
+        #222222 20px
+    );
+    color: #555;
+    font-weight: bold;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 0.1s, color 0.1s, border-color 0.1s;
+}
+
+/* 1. Default Hover (Mid-game or unstarted reset) */
+.reset-box:hover {
+    background-image: none;
+    background-color: #888888;
+    color: #000000;
+}
+
+/* 2. START MODE */
+.reset-box.start {
+    border-color: #ffe900;
+    color: #ffe900;
+}
+.reset-box.start:hover {
+    background-image: none;
+    background-color: #ffe900;
+    color: #000000;
+}
+
+/* 3. SUCCESS MODE */
+.reset-box.success {
+    border-color: #6ecb89;
+    color: #6ecb89;
+}
+.reset-box.success:hover {
+    background-image: none;
+    background-color: #6ecb89;
+    color: #000000;
+}
+
+/* 4. ERROR MODE */
+.reset-box.error {
+    border-color: #c25e5a;
+    color: #c25e5a;
+}
+.reset-box.error:hover {
+    background-image: none;
+    background-color: #c25e5a;
+    color: #000000;
+}
